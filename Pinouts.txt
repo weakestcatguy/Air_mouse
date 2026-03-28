@@ -1,0 +1,30 @@
+ESP32 Air Mouse Pinout List
+ADXL345 (Accelerometer/Gyro)
+
+VCC / 3V3 —> ESP32 3.3V
+
+GND —> ESP32 GND
+
+SCL —> ESP32 GPIO 22 (D22)
+
+SDA —> ESP32 GPIO 21 (D21)
+
+CS —> ESP32 3.3V (To enable I2C mode)
+
+SDO —> ESP32 GND (To set I2C address 0x53)
+
+Touch Sensor (Click Button)
+
+SIG / OUT —> ESP32 GPIO 13 (D13)
+
+VCC —> ESP32 3.3V
+
+GND —> ESP32 GND
+
+Push Button (Secondary Button)
+
+OUT —> ESP32 GPIO 34 (D34)
+
+VCC —> ESP32 3.3V (Use a 10k resistor if needed)
+
+GND —> ESP32 GND
